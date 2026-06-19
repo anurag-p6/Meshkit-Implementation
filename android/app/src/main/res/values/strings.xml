@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Invoice Suite</string>
+    <string name="title_activity_main">Invoice Suite</string>
+    <string name="package_name">com.aspiring.invoicesuite</string>
+    <string name="custom_url_scheme">com.aspiring.invoicesuite</string>
+</resources>
